@@ -90,6 +90,15 @@
       "sha256": "199f8e9910bffbd1b96bf3011ed0b2dc7434248c362bca240c7654c10ee3f6a4",
       "bytes": 54460,
       "authoritative_for": "原始图面与参数证据；非可提取的DWG块定义"
+    },
+    {
+      "id": "11",
+      "file": "references/original_images/11-2026-12-28-changing-room-plan.jpg",
+      "description": "2026-12-28 用户新提供更衣室平面底图",
+      "origin": "user_uploaded_image",
+      "sha256": "e8021fcde6bf5722caf5ac2dda34f8076419d036d6fd40265f02d34694a7623e",
+      "bytes": 243907,
+      "authoritative_for": "原图面事实参照；未确认的尺寸、设备型号和设计取值仍需核对；非原生CAD图块"
     }
   ],
   "original_cad_block_file_available": false

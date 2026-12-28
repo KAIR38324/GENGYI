@@ -1,19 +1,18 @@
 {
   "schema_version": "1.0",
-  "updated_local_date": "2026-11-17",
+  "updated_local_date": "2026-11-18",
   "units": "mm",
-  "registered_people": 600,
-  "peak_shift_people": 300,
+  "people_per_shift": 300,
+  "allowed_shift_counts": [1, 2],
   "shifts": 2,
   "sex_ratio": {
     "male": 0.5,
     "female": 0.5
   },
-  "shoe_allocation_basis": "registered_people",
-  "first_change_allocation_basis": "registered_people",
-  "second_change_allocation_basis": "peak_shift_people",
-  "reserve_ratio": 0.0,
-  "optional_historical_reserve_ratio": 0.1,
+  "shoe_allocation_basis": "selected_shifts_total",
+  "first_change_allocation_basis": "selected_shifts_total",
+  "second_change_allocation_basis": "people_per_shift",
+  "design_capacity_factor": 1.1,
   "boundary_clearance_mm": 1000,
   "boundary_clearance_mode": "minimum_and_preferred_snap",
   "boundary_exceptions": [],
@@ -26,7 +25,7 @@
     "S48"
   ],
   "stacking_enabled": true,
-  "stacking_policy": "storage_capacity_separate_from_crossing_eligibility",
+  "stacking_policy": "each_S48_requires_two_physically_adjacent_S24_neighbours",
   "default_layout_family": "original_S_shape",
   "orthogonal_drag_default": true,
   "allowed_rotations_deg": [
@@ -35,8 +34,8 @@
     180,
     270
   ],
-  "entry_seed": null,
-  "clean_exit_seed": null,
+  "door_openings": [],
+  "reserved_passages": [],
   "end_closure_status": "requires_geometry_or_explicit_design_definition",
   "hygiene_validation_initial": "unverified",
   "original_block_source_status": "missing",
@@ -50,7 +49,7 @@
     "vip_entry": "north",
     "knife_exit": "south"
   },
-  "footnote": "项目默认参数，不替代原始块和矩形内实际可用性校核",
+  "footnote": "项目默认参数，不替代原始块、实际闭合边界与使用条件校核",
   "required_first_release_room_modes": [
     "shoe",
     "first_change",
@@ -64,5 +63,22 @@
     "female_second"
   ],
   "room_state_isolation": true,
-  "shoe_boundary_rule_applies_to_other_modes": false
+  "shoe_boundary_rule_applies_to_other_modes": false,
+  "workflow": [
+    "population",
+    "stacking_choice",
+    "planning_preview",
+    "actual_closed_boundary",
+    "door_openings_and_reserved_passages",
+    "generate_adjust_commit"
+  ],
+  "boundary_shapes": [
+    "closed_concave_polyline",
+    "sloped_polyline",
+    "arc_polyline",
+    "rectangle"
+  ],
+  "shoe_depth_mm": 650,
+  "shoe_ventilation_duct_mm": 50,
+  "corner_radius_mm": 650
 }

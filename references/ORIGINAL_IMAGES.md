@@ -61,3 +61,9 @@
 ![3位洗靴机参数](original_images/10-1794325096089.png)
 
 原文件：[下载/查看](original_images/10-1794325096089.png)；SHA256 `199f8e9910bffbd1b96bf3011ed0b2dc7434248c362bca240c7654c10ee3f6a4`。
+
+## 11｜2026-12-28 新增更衣室平面底图
+
+![新增更衣室平面](original_images/11-2026-12-28-changing-room-plan.jpg)
+
+原文件：243907 字节，[下载/查看](original_images/11-2026-12-28-changing-room-plan.jpg)；SHA256 `e8021fcde6bf5722caf5ac2dda34f8076419d036d6fd40265f02d34694a7623e`。保留原图字节，未重绘；不将图上未核实的信息当作新设计要求。

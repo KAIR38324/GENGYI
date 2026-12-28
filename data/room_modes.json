@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_local_date": "2026-11-17",
+  "updated_local_date": "2026-11-18",
   "scope": "mandatory_complete_v1_room_modes",
   "units": "mm",
   "equipment_catalog": "equipment_catalog.json",
@@ -37,7 +37,7 @@
         "S18",
         "S24",
         "S48",
-        "CORNER_R600"
+        "CORNER_R650"
       ],
       "optional_auxiliary_equipment_ids": [
         "CUP100",
@@ -60,7 +60,8 @@
         "two_cells_per_person": true,
         "validity_requires_both_faces_accessible": true,
         "storage_capacity_separate_from_crossing_eligibility": true,
-        "nominal_corner_capacity": 0
+        "nominal_corner_capacity": 0,
+        "S48_requires_two_S24_chain_neighbours": true
       },
       "requires_dirty_clean_topology_validation": true,
       "requires_auto_multiple_candidates": true,
@@ -78,7 +79,15 @@
         "cabinet_footprint_m2",
         "boundary_area_m2",
         "bypass_status"
-      ]
+      ],
+      "shoe_dimensions": {
+        "depth_mm": 650,
+        "central_duct_mm": 50,
+        "nominal_each_face_mm": 300,
+        "single_height_mm": 600,
+        "stacked_height_mm": 1200,
+        "corner_radius_mm": 650
+      }
     },
     {
       "mode_id": "first_change",
@@ -102,7 +111,9 @@
         "front_operation_depth_mm": null,
         "door_opening_geometry": "from_original_block_or_product_drawing",
         "unverified_parameter_behavior": "allow_labelled_geometry_preview_but_never_claim_operation_pass",
-        "historical_950_mm_opposing_gap_is_validated_default": false
+        "historical_950_mm_opposing_gap_is_validated_default": false,
+        "minimum_inter_cabinet_aisle_mm": 1100,
+        "inter_cabinet_aisle_definition": "clear distance between fronts, shared by both sides; excludes cabinet depths, back-to-back and side contacts"
       },
       "capacity_rules": {
         "people_per_cabinet": 12,
@@ -386,5 +397,11 @@
       "female_second": 125
     }
   ],
-  "interpretation": "这些配置及验收例用于指导首版开发；不是已经实现的 CAD 插件，也不是房间净面积或操作可用性证明。"
+  "interpretation": "这些配置及验收例用于指导首版开发；不是已经实现的 CAD 插件，也不是房间净面积或操作可用性证明。",
+  "supported_boundary_shapes": [
+    "closed_concave_polyline",
+    "sloped_polyline",
+    "arc_polyline",
+    "rectangle"
+  ]
 }
