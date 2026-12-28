@@ -99,6 +99,24 @@
       "sha256": "e8021fcde6bf5722caf5ac2dda34f8076419d036d6fd40265f02d34694a7623e",
       "bytes": 243907,
       "authoritative_for": "原图面事实参照；未确认的尺寸、设备型号和设计取值仍需核对；非原生CAD图块"
+    },
+    {
+      "id": "12",
+      "file": "references/original_images/12-2026-12-28-room-conditions.png",
+      "description": "更衣及卫生辅房问题、配置与装修条件补充表",
+      "origin": "user_uploaded_image",
+      "sha256": "d6e8e03f39b9f806497a015d0b54cd1b6b2f4d9cc3dfdc7c1b7ee6f8af6ae92b",
+      "bytes": 1176369,
+      "authoritative_for": "原表问题、建议和材料做法；与04差异待确认"
+    },
+    {
+      "id": "13",
+      "file": "references/original_images/13-2026-12-28-carcass-clean-zone-capacity.png",
+      "description": "胴体净区单班65/双班130容量核算案例",
+      "origin": "user_uploaded_image",
+      "sha256": "b8af3c4fa65dd34d51901e06b6ec87a5e3be9aa68f9385b436b7ec18be61d146",
+      "bytes": 348656,
+      "authoritative_for": "独立分区原计算案例及复核；不覆盖默认人口"
     }
   ],
   "original_cad_block_file_available": false

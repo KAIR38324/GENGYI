@@ -67,3 +67,15 @@
 ![新增更衣室平面](original_images/11-2026-12-28-changing-room-plan.jpg)
 
 原文件：243907 字节，[下载/查看](original_images/11-2026-12-28-changing-room-plan.jpg)；SHA256 `e8021fcde6bf5722caf5ac2dda34f8076419d036d6fd40265f02d34694a7623e`。保留原图字节，未重绘；不将图上未核实的信息当作新设计要求。
+
+## 12｜各车间更衣及卫生辅房问题与房间条件
+
+![更衣及卫生辅房补充表](original_images/12-2026-12-28-room-conditions.png)
+
+原文件：1176369 字节，[下载/查看](original_images/12-2026-12-28-room-conditions.png)；SHA256 `d6e8e03f39b9f806497a015d0b54cd1b6b2f4d9cc3dfdc7c1b7ee6f8af6ae92b`。文字整理见[知识库 §7](../knowledge/DESIGN_KNOWLEDGE_BASE.md#7-补充底稿-12更衣与卫生辅房问题功能要求及装修构造2026-12-28)。
+
+## 13｜胴体净区单班65/双班130人容量计算实例
+
+![胴体净区容量核算](original_images/13-2026-12-28-carcass-clean-zone-capacity.png)
+
+原文件：348656 字节，[下载/查看](original_images/13-2026-12-28-carcass-clean-zone-capacity.png)；SHA256 `b8af3c4fa65dd34d51901e06b6ec87a5e3be9aa68f9385b436b7ec18be61d146`。文字和核算复核见[知识库](../knowledge/DESIGN_KNOWLEDGE_BASE.md) §8。

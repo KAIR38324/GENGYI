@@ -159,5 +159,97 @@
       "hand_boot_disinfection_elevation_mm": 1300
     }
   },
-  "full_room_facility_and_mep_transcription": "DESIGN_KNOWLEDGE_BASE.md §4"
+  "full_room_facility_and_mep_transcription": "DESIGN_KNOWLEDGE_BASE.md §4",
+  "supplemental_room_conditions": {
+    "source": "references/original_images/12-2026-12-28-room-conditions.png",
+    "details": "DESIGN_KNOWLEDGE_BASE.md §7",
+    "female_toilet_under_100": {
+      "persons": 15,
+      "positions_min": 1,
+      "positions_max": 2
+    },
+    "male_toilet_under_100_persons_per_position": 20,
+    "toilet_door_mm": [
+      1100,
+      1400
+    ],
+    "aisle_mm": 1300,
+    "urinal_centers_min_mm": 700,
+    "rockwool_board_thickness_mm": 50,
+    "clean_zone_pvc_mm": 2,
+    "boot_wash_polyurethane_floor_mm": 4,
+    "boot_room_corner_radius_mm": 50,
+    "laundry_capacity_kg": 100,
+    "laundry_wash_water_min_c": 60,
+    "laundry_steam_mpa": [
+      0.4,
+      0.6
+    ],
+    "shower_water_min_c": 45,
+    "conflict_status": "source values only; 04 different; confirm before selection"
+  },
+  "carcass_clean_zone_case": {
+    "source": "references/original_images/13-2026-12-28-carcass-clean-zone-capacity.png",
+    "details": "DESIGN_KNOWLEDGE_BASE.md §8",
+    "single_shift": 65,
+    "double_shift": 130,
+    "male_ratio": 0.6,
+    "female_ratio": 0.4,
+    "shoe": {
+      "units_24": 5,
+      "units_12": 1,
+      "capacity": 132,
+      "required": 130
+    },
+    "first_male": {
+      "units_12": 7,
+      "capacity": 84,
+      "required": 78
+    },
+    "first_female": {
+      "units_12": 5,
+      "capacity": 60,
+      "required": 52
+    },
+    "second_male": {
+      "capacity": 39,
+      "required": 39
+    },
+    "second_female": {
+      "capacity": 21,
+      "required_original": 21,
+      "required_recomputed": 26,
+      "conflict": true
+    },
+    "boots": {
+      "units_20": 7,
+      "capacity": 140,
+      "required": 130
+    },
+    "wash_disinfect_sinks": {
+      "units": 2,
+      "positions_each": 2,
+      "claimed_service": 65,
+      "throughput_verified": false
+    },
+    "toilets": {
+      "base_original": 52,
+      "base_explanation": null,
+      "window_min": 15,
+      "male_seat": 3,
+      "male_urinal": 3,
+      "female_seat": 4,
+      "male_demand_original": 32,
+      "female_demand_original": 21
+    },
+    "integrated_wash_disinfect": {
+      "units": 3,
+      "claimed_service": 90,
+      "required": 65,
+      "assumed_rate_per_min": 2,
+      "window_min": 15,
+      "verified": false
+    },
+    "scope": "separate example, not project default"
+  }
 }
