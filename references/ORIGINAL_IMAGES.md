@@ -79,3 +79,9 @@
 ![胴体净区容量核算](original_images/13-2026-12-28-carcass-clean-zone-capacity.png)
 
 原文件：348656 字节，[下载/查看](original_images/13-2026-12-28-carcass-clean-zone-capacity.png)；SHA256 `b8af3c4fa65dd34d51901e06b6ec87a5e3be9aa68f9385b436b7ec18be61d146`。文字和核算复核见[知识库](../knowledge/DESIGN_KNOWLEDGE_BASE.md) §8。
+
+## 14｜2026-12-28 当前二层（2F）平面及功能分区依据
+
+![当前2F平面](original_images/14-2026-12-28-2F-current-plan.png)
+
+原文件：248784 字节，[下载/查看](original_images/14-2026-12-28-2F-current-plan.png)；SHA256 `7b14f3a9e158b516b26f092d7c771c5387836413dc7b946f2483239f4fc7e3d4`。二层独立保留，不替换 V2 更衣室底图。[二层档案](plans/2F-current/README.md)，[知识库 §9](../knowledge/DESIGN_KNOWLEDGE_BASE.md)。

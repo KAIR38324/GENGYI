@@ -117,6 +117,15 @@
       "sha256": "b8af3c4fa65dd34d51901e06b6ec87a5e3be9aa68f9385b436b7ec18be61d146",
       "bytes": 348656,
       "authoritative_for": "独立分区原计算案例及复核；不覆盖默认人口"
+    },
+    {
+      "id": "14",
+      "file": "references/original_images/14-2026-12-28-2F-current-plan.png",
+      "description": "2026-12-28 当前二层2F平面，及用户指定功能",
+      "origin": "user_uploaded_image",
+      "sha256": "7b14f3a9e158b516b26f092d7c771c5387836413dc7b946f2483239f4fc7e3d4",
+      "bytes": 248784,
+      "authoritative_for": "二层现状图面及用户明确用途，非完整CAD几何"
     }
   ],
   "original_cad_block_file_available": false

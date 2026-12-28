@@ -93,5 +93,36 @@
     "shoe door dimensions",
     "garment hanger end margins, lines and support",
     "bootwasher drain final equipment interface"
+  ],
+  "additional_floor_plans": [
+    {
+      "id": "2F-current",
+      "floor": "2F",
+      "status": "current_floor_reference",
+      "independent_of_versions": [
+        "V1",
+        "V2"
+      ],
+      "source": "references/original_images/14-2026-12-28-2F-current-plan.png",
+      "archive_path": "references/plans/2F-current/14-2026-12-28-2F-current-plan.png",
+      "git_blob_sha": "7713c129df71aacedfceb72eaf89a8a121b94f2d",
+      "bytes": 248784,
+      "confirmed_zones": [
+        {
+          "relative": "南侧大白块及左侧三跨南侧",
+          "use": "参观走廊"
+        },
+        {
+          "relative": "中间楼梯旁圈定两跨，与右侧区相对",
+          "use": "更衣室＋休息室"
+        },
+        {
+          "relative": "中间楼梯右侧两跨",
+          "use": "实验室＋参观接待室"
+        }
+      ],
+      "geometry_status": "raster_reference_not_dimensioned_cad",
+      "details": "DESIGN_KNOWLEDGE_BASE.md §9"
+    }
   ]
 }
