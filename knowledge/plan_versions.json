@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-28",
+  "default_plan_version": "V2",
+  "source_priority": [
+    "latest_explicit_user_instruction",
+    "V2_geometry_for_current_plan",
+    "original_equipment_tables_with_later_confirmed_overrides",
+    "prior_design_rules_if_compatible",
+    "V1_historical_only",
+    "derived_estimate_not_fact"
+  ],
+  "plans": [
+    {
+      "id": "V1",
+      "status": "historical",
+      "description": "旧黑底 CAD 局部与总览，原 01–03",
+      "images": [
+        {
+          "file": "references/original_images/01-18754.jpg",
+          "version": "V1",
+          "archive_path": "references/plans/V1-original/01-18754.jpg",
+          "git_blob_sha": "b152ad814d527a3bf9bf987b059ab6d1b6fb835d",
+          "bytes": 180124
+        },
+        {
+          "file": "references/original_images/02-18753.jpg",
+          "version": "V1",
+          "archive_path": "references/plans/V1-original/02-18753.jpg",
+          "git_blob_sha": "8bef78c3db098b5502222ae8c18bfd1849da2070",
+          "bytes": 203017
+        },
+        {
+          "file": "references/original_images/03-18752.jpg",
+          "version": "V1",
+          "archive_path": "references/plans/V1-original/03-18752.jpg",
+          "git_blob_sha": "9f0313415fa55ff551b7bc00f7333f89d3ecee16",
+          "bytes": 145139
+        }
+      ]
+    },
+    {
+      "id": "V2",
+      "status": "current_design_baseline",
+      "description": "2026-12-28 用户上传最新白底平面，第11张",
+      "images": [
+        {
+          "file": "references/original_images/11-2026-12-28-changing-room-plan.jpg",
+          "version": "V2",
+          "archive_path": "references/plans/V2-current/11-2026-12-28-changing-room-plan.jpg",
+          "git_blob_sha": "fbaf46d95ceb039b2b7ff0e796a4bada12a5a3ff",
+          "bytes": 243907
+        }
+      ],
+      "observed_labels": [
+        {
+          "text": "磨刀室 44.52 m² CH=2.3",
+          "status": "readable_raster_label"
+        },
+        {
+          "text": "612鞋柜",
+          "status": "readable_label_capacity_meaning_unverified"
+        },
+        {
+          "text": "324人衣柜",
+          "status": "readable_lower_room_label_capacity_unverified"
+        },
+        {
+          "text": "5号楼梯；洗衣房；洗衣机；烘干机；卫生间相关设施",
+          "status": "readable_or_visible"
+        }
+      ],
+      "geometry_status": "raster_reference_not_dimensioned_cad",
+      "verified_effective_capacity": null
+    }
+  ],
+  "equipment_tables": "original_images_04_to_10_shared_independent_of_plan_version",
+  "latest_shoe_depth_mm": 650,
+  "central_duct_mm": 50,
+  "corner_radius_mm": 650,
+  "latest_project_population": {
+    "people_per_shift": 300,
+    "shifts": 2,
+    "male_ratio": 0.5,
+    "design_capacity_factor": 1.1,
+    "capacity_basis": "shoe_and_first_change_selected_shift_total; second_change_peak_one_shift; gender_split_before_ceil",
+    "note": "v0.7.0 current defaults; V2 labels are not calculated targets; historical 0% reserve examples retained"
+  },
+  "unknowns": [
+    "V2 full CAD geometry and net room dimensions",
+    "original native CAD block source",
+    "V2 effective capacity and exact unclear labels",
+    "shoe door dimensions",
+    "garment hanger end margins, lines and support",
+    "bootwasher drain final equipment interface"
+  ]
+}

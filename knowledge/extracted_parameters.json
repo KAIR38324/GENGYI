@@ -1,0 +1,163 @@
+{
+  "schema_version": "1.0",
+  "units": "mm unless stated",
+  "source": "original_images_04_to_10; user overrides and current repository design logic",
+  "equipment_catalog_path": "../data/equipment_catalog.json",
+  "rule_summary": {
+    "shoe_depth_mm": 650,
+    "shoe_original_depth_mm": 600,
+    "central_duct_mm": 50,
+    "corner_radius_mm": 650,
+    "shoe_nominal_cell_mm": [
+      250,
+      300,
+      200
+    ],
+    "shoe_door_raw_mm": [
+      260,
+      168
+    ],
+    "shoe_door_conflict": true,
+    "shoe_boundary_mm": 1000,
+    "first_change_aisle_clear_mm": 1100,
+    "stacking_rule": "S48 directly flanked by S24 on both ends",
+    "room_population_current": {
+      "selected_shift_total": 600,
+      "peak_shift": 300,
+      "design_factor": 1.1,
+      "shoe_target": 660,
+      "first_target_each_sex": 330,
+      "second_target_each_sex": 165
+    }
+  },
+  "equipment_additional": {
+    "S24": {
+      "material": "SUS304",
+      "sheet_mm": 1,
+      "hinge_mm": 1.5,
+      "door": "recessed magnetic",
+      "handle": "recessed",
+      "process": "cut, press, weld"
+    },
+    "CUP100": {
+      "material": "SUS304",
+      "sheet_mm": 1
+    },
+    "LOCKER12": {
+      "material": "SUS304",
+      "body_sheet_mm": 1.2,
+      "locker_layout": "3 columns × 4 levels",
+      "lock": {
+        "voltage_dc_v": 4.5,
+        "battery": "3 AA alkaline",
+        "static_max_uA": 40,
+        "dynamic_max_mA": 100,
+        "open_count_min": 30000,
+        "auto_close_sec": 3,
+        "working_temperature_c": [
+          -15,
+          60
+        ],
+        "working_relative_humidity_percent": [
+          15,
+          90
+        ],
+        "storage_temp_without_battery_c": [
+          -40,
+          85
+        ]
+      }
+    },
+    "HANGER_CUSTOM": {
+      "material": "SUS304",
+      "tube_od_mm": 25,
+      "wall_mm": 2,
+      "horizontal_mm": 450,
+      "vertical_excluding_bolt_mm": 650,
+      "hook_length_mm": 50,
+      "hook_diameter_mm": 4,
+      "pitch_mm": 100,
+      "M10_bolt_approx_mm": 100,
+      "source_ceiling_panel_mm": 50,
+      "structural_capacity_verified": false
+    },
+    "HANDWASH5": {
+      "dimensions_mm": [
+        1900,
+        475,
+        1110
+      ],
+      "weight_kg": 34,
+      "power_W": 150,
+      "voltage": "220V AC 50Hz",
+      "supply": "DN15",
+      "drain": "DN32",
+      "wall_water_connection_height_mm": 400,
+      "water": "cold and hot",
+      "control": "sensor or pedal"
+    },
+    "BOOTWASH3": {
+      "dimensions_mm": [
+        1870,
+        615,
+        950
+      ],
+      "brush_material": "polyester+PP",
+      "brush_mm": [
+        140,
+        260
+      ],
+      "brush_angle_less_than_deg": 10,
+      "step_height_mm": 300,
+      "supply": "DN15",
+      "drain_equipment_original": "DN32",
+      "drain_facility_table": "DN40",
+      "drain_revised_note": "DN50",
+      "design_provisional": "DN50",
+      "final_interface_verified": false,
+      "facility_table_power_W": 900
+    },
+    "BOOTDRY20": {
+      "positions": 20,
+      "power_W": 1200,
+      "voltage_v": 220,
+      "dimensions_mm": null
+    },
+    "METAL_DETECTOR": {
+      "voltage_v": 220,
+      "power_less_than_W": 100,
+      "dimensions_mm": null
+    },
+    "AIR_SHOWER": {
+      "voltage_v": 380,
+      "power_W": 6600,
+      "dimensions_mm": null
+    },
+    "DISINFECTION_TRAY": {
+      "dimensions_mm": [
+        1000,
+        600,
+        100
+      ],
+      "sheet_mm": 1,
+      "mat": true
+    },
+    "CHANGING_MIRROR": {
+      "width_mm": 1400,
+      "height_mm": 1600,
+      "bottom_mm": 600
+    },
+    "UV": {
+      "mounting_height_mm": 2200,
+      "voltage_v": 220,
+      "power_W": 15
+    },
+    "HAND_DRYER": {
+      "power_W": 1850,
+      "voltage_v": 220,
+      "toilet_elevation_mm": 1500,
+      "hand_boot_disinfection_elevation_mm": 1300
+    }
+  },
+  "full_room_facility_and_mep_transcription": "DESIGN_KNOWLEDGE_BASE.md §4"
+}

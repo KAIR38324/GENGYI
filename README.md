@@ -1,6 +1,13 @@
 # GENGYI｜更衣室设计底稿（2026-12-28）
 本分支是后续深化设计的事实依据与资料储备，不是新的 CAD 插件开发分支。不要求安装插件。原始资料保持原样；规则变更、参考计算及历史否决方案分开存档。
 
+## 后续 AI 从这里开始
+
+**[更衣室深化设计总览知识库](knowledge/DESIGN_KNOWLEDGE_BASE.md)**：已逐张读取 11 张原图，转录全专业总表、设备参数、人口容量及设计规则；无需先读原图。最新底图默认 **V2**，V1 仅供历史参照。
+
+- [V2 当前底图](references/plans/V2-current/README.md)；[V1 历史底图](references/plans/V1-original/README.md)
+- [底图版本注册表](knowledge/plan_versions.json)；[补充机器可读参数](knowledge/extracted_parameters.json)
+
 ## 先看什么
 | 资料 | 入口 |
 |---|---|
